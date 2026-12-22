@@ -29,4 +29,4 @@ python src/analysis.py
 
 ## Yandex DataLens
 
-Публикация ожидает входа в аккаунт. [Схема дашборда](dashboard/README.md).
+[Открыть дашборд](https://datalens.yandex/j2s1padeejvy1?_share_link=public) · [Снимок](dashboard/dashboard.png) · [Памятка для защиты](defense.md) [Схема дашборда](dashboard/README.md).
