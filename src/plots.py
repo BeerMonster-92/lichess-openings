@@ -1,3 +1,6 @@
+import matplotlib
+
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 from load_data import ROOT
@@ -43,3 +46,4 @@ def draw_charts(games, months, popular):
     fig, ax = plt.subplots(figsize=(7, 6))
     ax.scatter([g["white"] for g in games], [g["black"] for g in games], s=6, alpha=0.12, color=blue)
     save(fig, ax, "ratings.png", "Рейтинги соперников", "Рейтинг белых", "Рейтинг чёрных")
+
